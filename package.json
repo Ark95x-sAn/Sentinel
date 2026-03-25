@@ -1,0 +1,29 @@
+{
+  "name": "sentinel",
+  "version": "1.0.0",
+  "description": "Your personal intelligence terminal. 27+ sources. One command. Zero cloud.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "dev": "node --trace-warnings server.mjs",
+    "sweep": "node apis/briefing.mjs",
+    "inject": "node dashboard/inject.mjs",
+    "brief:save": "node apis/save-briefing.mjs",
+    "diag": "node diag.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "optionalDependencies": {
+    "discord.js": "^14.16.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "author": "Ark95x",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ark95x-sAn/Sentinel.git"
+  }
+}
